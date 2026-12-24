@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="nbBg" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9B83E8" />
+      <stop offset="100%" stop-color="#7559D9" />
+    </linearGradient>
+    <linearGradient id="nbPetal" x1="60" y1="24" x2="60" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8F1" />
+      <stop offset="100%" stop-color="#E6DDFB" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#nbBg)" />
+  <circle cx="60" cy="40" r="16" fill="url(#nbPetal)" opacity="0.92" />
+  <circle cx="80" cy="60" r="16" fill="url(#nbPetal)" opacity="0.86" />
+  <circle cx="60" cy="80" r="16" fill="url(#nbPetal)" opacity="0.92" />
+  <circle cx="40" cy="60" r="16" fill="url(#nbPetal)" opacity="0.86" />
+  <circle cx="60" cy="60" r="17" fill="#FAF8F1" />
+  <text
+    x="60"
+    y="67"
+    text-anchor="middle"
+    font-family="Nunito, Segoe UI, Arial, sans-serif"
+    font-size="22"
+    font-weight="800"
+    fill="#7559D9"
+  >
+    4
+  </text>
+</svg>

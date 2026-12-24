@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="iconGrad" x1="40" y1="30" x2="472" y2="482" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9B83E8" />
+      <stop offset="100%" stop-color="#6B4CD1" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#iconGrad)" />
+  <circle cx="256" cy="164" r="68" fill="#FAF8F1" opacity="0.92" />
+  <circle cx="348" cy="256" r="68" fill="#FAF8F1" opacity="0.86" />
+  <circle cx="256" cy="348" r="68" fill="#FAF8F1" opacity="0.92" />
+  <circle cx="164" cy="256" r="68" fill="#FAF8F1" opacity="0.86" />
+  <circle cx="256" cy="256" r="76" fill="#FFFFFF" />
+  <text
+    x="256"
+    y="286"
+    text-anchor="middle"
+    font-family="Nunito, Segoe UI, Arial, sans-serif"
+    font-size="92"
+    font-weight="900"
+    fill="#7559D9"
+  >
+    2+
+  </text>
+</svg>

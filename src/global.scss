@@ -1,0 +1,183 @@
+@use './theme/variables.scss';
+
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/padding.css';
+@import '@ionic/angular/css/flex-utils.css';
+@import '@ionic/angular/css/display.css';
+
+html,
+body {
+  background: var(--nb-mesh-bg);
+  color: var(--nb-text);
+  font-family: var(--ion-font-family);
+  overflow-x: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+ion-app {
+  background: var(--nb-mesh-bg);
+}
+
+ion-content {
+  --background: var(--nb-mesh-bg);
+  --color: var(--nb-text);
+}
+
+ion-header {
+  box-shadow: none !important;
+}
+
+ion-toolbar {
+  --background: rgba(250, 248, 241, 0.84);
+  backdrop-filter: blur(10px);
+  --color: var(--nb-text);
+  --border-width: 0;
+}
+
+.nb-page-shell {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 12px 18px calc(22px + env(safe-area-inset-bottom));
+}
+
+.nb-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-radius: var(--nb-radius-md);
+  box-shadow: var(--nb-shadow-sm);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.nb-btn-pressable {
+  transition:
+    transform 150ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 150ms ease,
+    filter 150ms ease,
+    opacity 150ms ease;
+  cursor: pointer;
+
+  @media (hover: hover) {
+    &:hover:not(:disabled) {
+      transform: translateY(-2px);
+      filter: brightness(1.03);
+    }
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.95);
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+.nb-modal-sheet {
+  --background: transparent;
+  --box-shadow: none;
+  --width: min(90vw, 390px);
+  --height: auto;
+  --border-radius: 24px;
+}
+
+/* Shared Vibrant Keyframes */
+@keyframes nbFloatOrb {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(10px, -14px, 0) scale(1.06);
+  }
+}
+
+@keyframes nbShimmer {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+@keyframes nbShakeX {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-7px);
+  }
+  40% {
+    transform: translateX(7px);
+  }
+  60% {
+    transform: translateX(-5px);
+  }
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes nbBloomRing {
+  0% {
+    opacity: 0.75;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.42);
+  }
+}
+
+@keyframes nbConfettiFall {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, -10px, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--drift-x, 24px), 260px, 0) rotate(520deg) scale(0.7);
+  }
+}
+
+@keyframes nbBounceIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.85);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(2px) scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes nbSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes nbPulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(117, 89, 217, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(117, 89, 217, 0);
+  }
+}
